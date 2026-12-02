@@ -140,5 +140,5 @@ Este projeto é privado e proprietário da Agência Esfera.
 
 **Agência Esfera**
 - Email: administrativo@agenciaesfera.com.br
-- Endereço: Av. Rep. Argentina, 1228 - Vila Izabel, Curitiba - PR, 80610-260
+- Endereço: Rua Emiliano Perneta, 466 - Sala 1701 - Centro, Curitiba - PR, 80420-080
 - Website: https://agenciaesfera.com.br

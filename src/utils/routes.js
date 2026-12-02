@@ -40,8 +40,8 @@ export const social = {
 export const contact = {
 	phone: '(41) 3340-4300',
 	email: 'administrativo@agenciaesfera.com.br',
-	address: 'Av. Rep. Argentina, 1228 - Sala 2210 - Vila Izabel, Curitiba - PR, 80610-260',
-	gmaps: 'https://maps.app.goo.gl/Sg1E92zC1FYNJMYx7'
+	address: 'Rua Emiliano Perneta, 466 - Sala 1701 - Centro, Curitiba - PR, 80420-080',
+	gmaps: 'https://www.google.com/maps/search/?api=1&query=Rua+Emiliano+Perneta%2C+466%2C+Curitiba+-+PR%2C+80420-080'
 }
 
 // social links

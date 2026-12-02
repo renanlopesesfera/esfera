@@ -97,10 +97,10 @@ export default function RootLayout({
 		"description": "Transformamos ideias em experiências extraordinárias. Eventos corporativos 360º que conectam pessoas e resultados.",
 		"address": {
 			"@type": "PostalAddress",
-			"streetAddress": "Av. Rep. Argentina, 1228",
-			"addressLocality": "Vila Izabel, Curitiba",
+			"streetAddress": "Rua Emiliano Perneta, 466 - Sala 1701",
+			"addressLocality": "Curitiba",
 			"addressRegion": "PR",
-			"postalCode": "80610-260",
+			"postalCode": "80420-080",
 			"addressCountry": "BR"
 		},
 		"contactPoint": [
